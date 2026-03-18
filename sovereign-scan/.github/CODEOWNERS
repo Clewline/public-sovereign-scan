@@ -1,0 +1,11 @@
+# CODEOWNERS
+# Changes to these paths require review from the listed owners.
+
+# Article mapping is the intellectual core — requires maintainer review
+docs/article-mapping.md @sal-kimmich
+
+# Check interface changes affect all contributors
+checks/README.md @sal-kimmich
+
+# All other changes default to maintainer review
+* @sal-kimmich
